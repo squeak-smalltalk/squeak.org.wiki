@@ -1,3 +1,7 @@
+IF YOU DO WANT TO ADD YOUR PUBLICATION TO THE SITE, EDIT THE REFERENCES.BIB!
+
+This page is for documentation purposes only, in case we need to redo any work with the raw data. The original references.bib was generated from a [mendeley group](https://www.mendeley.com/groups/7230621/squeak/overview/) and transformed using the following scripts:
+
 ## The script to put author names in the right order
 ````Python
 import re
