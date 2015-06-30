@@ -7,4 +7,4 @@ Welcome to the squeak.org wiki!
 ## Adding publications to the research page
 Please add your publication to the bibtex file in `_research`. We use capitalized titles and order author names as `<first name> <second name>`.
 
-For details on the generation process applied look at the [bibliography details page](bibliography_details).
+For details on the generation process applied look at the [bibliography details page](Bibliography-Details).
